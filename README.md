@@ -9,4 +9,4 @@ An HTTP server written in C++98 for the 42 webserv project. It uses a single epo
 ## Note
 
 42 School doesnt recommend to publish solutions for study projects so only documentation is published.
-If you are interested in code we can provide you private assess.
+If you are interested in code we can provide you private access.
